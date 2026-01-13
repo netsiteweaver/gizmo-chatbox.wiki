@@ -1,5 +1,3 @@
-# Module Structure
-
 This document describes the file structure of the Gizmo Chat Module.
 
 ```
