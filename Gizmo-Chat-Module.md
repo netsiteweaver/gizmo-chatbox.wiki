@@ -1,5 +1,3 @@
-# Gizmo Chat Module
-
 A feature-rich, real-time chat module for CodeIgniter applications with a modern floating widget interface.
 
 ![Version](https://img.shields.io/badge/version-1.0-blue.svg)
