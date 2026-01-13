@@ -1,5 +1,3 @@
-# Release Checklist
-
 Use this checklist when preparing a new release of Gizmo Chat Module.
 
 ## Pre-Release
