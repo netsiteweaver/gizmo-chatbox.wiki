@@ -1,5 +1,3 @@
-# Package Information
-
 ## Gizmo Chat Module v1.0
 
 A complete, production-ready chat module for CodeIgniter applications.
